@@ -35,3 +35,12 @@
     width: 100%;
     height: auto;
 }
+
+
+/* Урок 2 */
+
+.box {
+    width: 150px;
+    height: 150px;
+    background-color: darkcyan;
+}
